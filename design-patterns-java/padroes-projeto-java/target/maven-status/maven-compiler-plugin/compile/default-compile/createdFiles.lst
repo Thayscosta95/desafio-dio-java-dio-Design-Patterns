@@ -1,0 +1,10 @@
+dio\gof\App.class
+dio\gof\facade\SubSistema2.class
+dio\gof\facade\Facade.class
+dio\gof\facade\SubSistema1.class
+dio\gof\strategy\Comportamento.class
+dio\gof\strategy\ComportamentoAgressivo.class
+dio\gof\strategy\ComportamentoDefensivo.class
+dio\gof\strategy\ComportamentoNormal.class
+dio\gof\strategy\Robo.class
+dio\gof\singleton\SingletonEager.class
